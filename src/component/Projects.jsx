@@ -4,9 +4,7 @@ export default function Projects() {
       <h2>Projects</h2>
 
       <ul>
-        <li>🌱 Green Certifications App</li>
-        <li>🏨 Hotel Management System</li>
-        <li>🏍️ Bike Mechanic Business App</li>
+        <li>Papyrus</li>
       </ul>
     </section>
   );
