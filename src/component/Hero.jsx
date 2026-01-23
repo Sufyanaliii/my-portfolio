@@ -4,7 +4,7 @@ export default function Hero() {
       <h1>Hi, I’m Muhammad Sufyan 👋</h1>
       <p>React Developer | Firebase | Flutter</p>
       <a
-        href="/cv.pdf"  // Now it's in public folder
+        href="/Muhammad_Sufyan_CV.pdf"  // Now it's in public folder
         download="Muhammad_Sufyan_CV.pdf"
         style={{
           display: "inline-block",
